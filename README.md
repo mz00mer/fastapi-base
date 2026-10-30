@@ -7,7 +7,7 @@ Shared base Docker image for every Python app in the mz00mer portfolio.
 In an app's Dockerfile:
 
 ```dockerfile
-FROM ghcr.io/mz00mer/fastapi-base:3.11-2026.05
+FROM ghcr.io/mz00mer/fastapi-base:3.11-2026.10
 
 USER root
 RUN apt-get update && apt-get install -y --no-install-recommends nodejs npm \
@@ -31,7 +31,7 @@ CMD ["gunicorn", "<app>.main:app", "-k", "uvicorn.workers.UvicornWorker", \
 
 ## What's in this image
 
-- Python 3.11 (slim)
+- Python 3.11 (slim), Debian packages upgraded at build time
 - tini (PID 1 signal handler)
 - WeasyPrint runtime deps (cairo, pango, DejaVu/Liberation fonts)
 - tesseract-ocr
@@ -42,6 +42,7 @@ CMD ["gunicorn", "<app>.main:app", "-k", "uvicorn.workers.UvicornWorker", \
 ## Versioning
 
 Tags follow the pattern `<python-version>-<release-yyyy.mm>`:
+- `3.11-2026.10` — Python 3.11, Oct 2026: Debian security upgrades + pip/setuptools/wheel bumped (clears trivy HIGH/CRITICAL).
 - `3.11-2026.05` — Python 3.11, May 2026 release.
 
 Apps pin a specific tag in their Dockerfile. Bumping the tag is a portfolio-

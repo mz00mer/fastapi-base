@@ -32,7 +32,7 @@ jobs:
         with:
           images: ghcr.io/mz00mer/fastapi-base
           tags: |
-            type=raw,value=3.11-2026.05
+            type=raw,value=3.11-2026.10
             type=raw,value=latest
             type=ref,event=tag
             type=sha,prefix=sha-,format=short
