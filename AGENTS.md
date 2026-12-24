@@ -21,11 +21,11 @@ Push to `main`. `.github/workflows/publish.yml` publishes the image to ghcr.io.
 - Tags follow `<python-version>-<release-yyyy.mm>`. Update the tag list in `publish.yml` when you change the `Dockerfile`.
 - Apps pin a tag. Bumping a tag is a portfolio-wide change.
 
-<!-- tech-stack:begin v1 -->
+<!-- tech-stack:begin v2 -->
 ## Rules
 - Never print or commit a real secret value.
 - Open a PR. Never write to main.
-- Follow `CORE-STACK.md` for library choices.
+- Follow `Tech-Stack/CORE-STACK.md` (tech-stack repo) for library choices.
 - Query the graph before you grep.
 - Mark a command you cannot verify as `UNVERIFIED: <command>`.
 - When a second agent runs here: one writer per file.
@@ -35,7 +35,7 @@ Read `README.md` and `refs/`. Do not copy their content into this file.
 
 ## Links
 - https://github.com/mz00mer/tech-stack
-- `HOUSE-RULES.md`, `CONTRIBUTING-AGENTS.md`
+- In that repo: `Tech-Stack/PORTFOLIO-MAP.md` (all repos), `Tech-Stack/HOUSE-RULES.md`, `Tech-Stack/CONTRIBUTING-AGENTS.md`
 
 ## Graphify
 Graph exists in `graphify-out/`.
